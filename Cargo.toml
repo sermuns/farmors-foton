@@ -1,0 +1,9 @@
+[package]
+name = "farmors-foton"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+jiff = "0.2"
+walkdir = "2"
